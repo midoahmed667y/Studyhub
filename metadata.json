@@ -1,0 +1,6 @@
+{
+  "name": "منصة مذاكرة وتحدي — خطة ديسمبر 2026",
+  "description": "منصة تفاعلية ثلاثية الأبعاد لتنظيم المذاكرة وتحدي الساعات المباشر بين ميدو وهايا مع تايمر كرونومتر ومزامنة فورية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
